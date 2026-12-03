@@ -4,7 +4,7 @@ Docker и Docker Compose: проверенные примеры из стате�
 
 | Пример | Что внутри | Статья |
 |---|---|---|
-| [`docker-compose/`](docker-compose/) | nginx, Adminer и PostgreSQL в двух сетях, healthcheck, том для базы | [Docker Compose: compose.yml и команды](https://serverplace.ru/docker/docker-compose/) |
+| [`docker-compose/`](docker-compose/) | nginx, Adminer и PostgreSQL в двух сетях, healthcheck, том для базы | [Docker Compose: что это, compose.yml и команды](https://serverplace.ru/docker/docker-compose/) |
 
 ## Архитектура
 
@@ -35,7 +35,7 @@ docker compose up -d --wait
 
 ## Другие репозитории
 
-- [self-hosted-examples](https://github.com/serverplace-ru/self-hosted-examples): свои сервисы на сервере (n8n и другие).
+- [self-hosted-examples](https://github.com/serverplace-ru/self-hosted-examples): свои сервисы на сервере (n8n, Nextcloud).
 
 ## Лицензия
 
